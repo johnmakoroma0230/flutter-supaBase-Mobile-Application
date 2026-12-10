@@ -154,5 +154,5 @@ docs/erd.png, docs/erd.svg
 John M.A Koroma   905006289
 Princess Saio Turay 
 Zainab M. Jalloh 
-Mohamed Alpha Dumbuya
+Mohamed Alpha Dumbuya 905004250
 Amadu Borboh Bah 905005866
