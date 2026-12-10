@@ -1,0 +1,16 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "KampusKar (Chrome)",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "deviceId": "chrome",
+      "args": [
+        https://mbrnzuuyeipeenjebooe.supabase.co/rest/v1/,
+        --dart-define=SUPABASE_ANON_KEY=YOUR-ANON-KEY
+      ]
+    }
+  ]
+}
