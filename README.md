@@ -152,7 +152,7 @@ docs/erd.png, docs/erd.svg
 
 ## Team: BSEM Group 8
 John M.A Koroma   905006289
-Princess Saio Turay 
-Zainab M. Jalloh 
+Princess Saio Turay 905006326
+Zainab M. Jalloh
 Mohamed Alpha Dumbuya 905004250
 Amadu Borboh Bah 905005866
